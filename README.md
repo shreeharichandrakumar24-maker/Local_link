@@ -3,6 +3,12 @@
 > **Empowering Communities, One Skill at a Time**  
 > A skill exchange platform connecting local skilled workers (carpenters, plumbers, maids, electricians, etc.) with people who need their services.
 
+### 🔗 Live Demo
+
+**Try it now:** [https://breaking-bugs.web.app/](https://breaking-bugs.web.app/)
+
+> Hosted on Firebase Hosting — create an account or sign in with Google to explore the platform.
+
 ## 🌟 Core Features
 
 ### 1. 📱 SMS Registration (No Smartphone Needed!)
